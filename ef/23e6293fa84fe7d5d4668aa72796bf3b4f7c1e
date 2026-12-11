@@ -1,0 +1,24 @@
+channx/README.md
+  s_f389c26930afba::t_3f556ceafbc8d3 7-55,73,97,100,115,126
+README.md
+  s_f389c26930afba::t_3f556ceafbc8d3 3-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ef23e6293fa84fe7d5d4668aa72796bf3b4f7c1e",
+  "prompts": {},
+  "sessions": {
+    "s_f389c26930afba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26743-eb22-7042-851b-055a9db15928",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zoumo <jim.zoumo@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3f556ceafbc8d3": 14
+  }
+}
